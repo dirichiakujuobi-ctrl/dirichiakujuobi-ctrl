@@ -1,16 +1,30 @@
-## Hi there 👋
+# Dirichi Akujuobi Emmanuel
 
-<!--
-**dirichiakujuobi-ctrl/dirichiakujuobi-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | Abuja, Nigeria**
 
-Here are some ideas to get you started:
+I build responsive websites and web applications, from front-end interfaces to backend services and deployment. I work with React, JavaScript, PHP/Laravel, REST APIs, MySQL, and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Responsive websites and web applications
+- REST API development and integration
+- PHP to Laravel modernization
+- MySQL database work
+- Deployment and maintenance on AWS
+
+## Selected live projects
+
+- [Justice City Ltd](https://justicecityltd.com/) — corporate website
+- [Save the Poor Foundation](https://savethepoorfoundation.org.ng/) — nonprofit website
+- [Hope Rising](https://hoperising.org.ng/) — nonprofit website
+
+## Tools
+
+React · JavaScript · HTML · CSS · Tailwind CSS · PHP · Laravel · Node.js · MySQL · AWS · Git · WordPress · Figma
+
+## Links
+
+- [Portfolio](https://dirichiakujuobi.com/)
+- [LinkedIn](https://www.linkedin.com/in/akujuobi-dirichi-05979212a/)
+
+Open to remote software engineering and full-stack web development opportunities.
