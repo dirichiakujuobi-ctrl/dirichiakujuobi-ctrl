@@ -12,7 +12,7 @@ I build responsive websites and web applications, from front-end interfaces to b
 - [Save the Poor Foundation](https://savethepoorfoundation.org.ng/) — nonprofit website
 - [Hope Rising](https://hoperising.org.ng/) — nonprofit website
 ## Open-source tool
-- [TaskAccess: AI task eligibility from Nigeria](https://github.com/dirichiakujuobi-ctrl/ai-task-eligibility-checker) — a searchable, source-linked checker for country access, signup status and VPN rules, with dated evidence and a community correction path.
+- [TaskAccess: AI task eligibility from Nigeria](https://github.com/dirichiakujuobi-ctrl/ai-task-eligibility-checker) · [Live checker](https://dirichiakujuobi-ctrl.github.io/ai-task-eligibility-checker/) — a searchable, source-linked checker for country access, signup status and VPN rules, with dated evidence and a community correction path.
 ## Tools
 React · JavaScript · HTML · CSS · Tailwind CSS · PHP · Laravel · Node.js · MySQL · AWS · Git · WordPress · Figma
 ## Links
